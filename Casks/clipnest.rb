@@ -1,6 +1,6 @@
 cask "clipnest" do
-  version "1.5.2"
-  sha256 "c3732c83d3a870b6c7971e506d158d8c04dec59d6c87135015719336c17f02f1"
+  version "1.5.3"
+  sha256 "ae62c53d510000aa22a01c804a453dca8abe9a24828cca13c47a30ef2e881ae0"
 
   url "https://github.com/nekoleamo/clipnest/releases/download/v#{version}/clipnest-#{version}-macos.zip"
   name "clipnest"
